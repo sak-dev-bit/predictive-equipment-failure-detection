@@ -1,0 +1,26 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+env.bak/
+venv.bak/
+
+# Project specific
+mlruns/
+inference.db
+inference.db-journal
+reports/
+data/processed/*.txt
+data/processed/*.pdf
+data/raw/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Logs
+*.log
+flaml_automl.log

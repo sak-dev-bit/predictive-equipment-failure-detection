@@ -1,0 +1,9 @@
+pandas
+numpy
+scikit-learn
+xgboost
+flaml
+shap
+mlflow
+streamlit
+# sqlite3 is part of the Python standard library, no need to install
